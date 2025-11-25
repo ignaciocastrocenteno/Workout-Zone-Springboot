@@ -15,16 +15,27 @@
 	<description>Workout-Zone is a CLI program that allows the use of CRUD (Create, Read, Update &amp; Delete) operations, intended to be use by gym employees to effectively manage the gym operations from a single place, by using a software application through the terminal. The project uses the framework Springboot.</description>
 	<url/>
 	<licenses>
-		<license/>
+		<license>
+			<name>GNU General Public License v3.0</name>
+			<url>https://www.gnu.org/licenses/gpl-3.0.html</url>
+			<distribution>repo</distribution>
+		</license>
 	</licenses>
 	<developers>
-		<developer/>
+		<developer>
+			<id>ignaciocastrocenteno</id>
+			<name>Ignacio Julián Castro Centeno</name>
+			<email>ignaciocastrocenteno@gmail.com</email>
+			<roles>
+				<role>Software Engineer</role>
+			</roles>
+		</developer>
 	</developers>
 	<scm>
-		<connection/>
-		<developerConnection/>
-		<tag/>
-		<url/>
+		<url>https://github.com/ignaciocastrocenteno/Workout-Zone-Springboot</url>
+		<connection>scm:git:https://github.com/ignaciocastro/Workout-Zone-Springboot.git</connection>
+		<developerConnection>scm:git:git@github.com:ignaciocastrocenteno/Workout-Zone-Springboot.git</developerConnection>
+		<tag>HEAD</tag>
 	</scm>
 	<properties>
 		<java.version>21</java.version>

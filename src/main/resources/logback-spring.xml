@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <!-- The idea here is to keep the console messaging to the minimum necessary, avoiding bloating the terminal logs -->
+        <encoder>
+<!--            <pattern>[%thread] %-5level: %logger - %msg%n</pattern> -->
+            <pattern>%msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- We can set different levels of console messaging, and change the expected behavior according to its type. -->
+    <!-- Here we're defining to showcase the informational messages only, avoiding a bloated console scenario. -->
+    <root level="info">
+        <appender-ref ref="STDOUT"/>
+    </root>
+
+</configuration>
+
+<!-- logback-spring.xml is a file that allows us to manage the amount and form that all Spring Boot messages
+on the Spring's console will look like, by implementing a pattern to simplify and ease each feedback reading.
+This is not part of the Spring Boot default configuration, this is a custom XML file that I created. -->

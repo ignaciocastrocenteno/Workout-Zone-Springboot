@@ -73,6 +73,9 @@
 						<path>
 							<groupId>org.projectlombok</groupId>
 							<artifactId>lombok</artifactId>
+							<!-- Adding the Lombok version explicitly, to avoid possible issues while generating
+							 Getter & Setter method, constructors and the toString() method. -->
+							<version>1.18.42</version>
 						</path>
 					</annotationProcessorPaths>
 				</configuration>

@@ -17,7 +17,7 @@ import java.util.List;
     making the Spring application unusable.
  */
 @Service
-public class CustomerService implements ICustomerService<Customer> {
+public class CustomerService implements IService<Customer> {
     /*
         @Autowired : A Dependency Injection from the 'Repository' layer to the 'Service' layer, generating a reference to
         the 'CustomerRepository' interface, related to this class. To achieve this purpose, we have to use the Lombok

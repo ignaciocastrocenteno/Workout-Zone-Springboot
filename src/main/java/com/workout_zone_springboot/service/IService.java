@@ -10,7 +10,7 @@ import java.util.List;
  * principles.
  * @param <E>
  */
-public interface ICustomerService<E> {
+public interface IService<E> {
     // CRUD (Create-Read-Update-Delete) Interface
     /**
      * Recovers all the available registers from a given SQL table on the database.

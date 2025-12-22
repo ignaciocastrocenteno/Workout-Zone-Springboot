@@ -1,6 +1,6 @@
 package com.workout_zone_springboot;
 
-import com.workout_zone_springboot.service.ICustomerService;
+import com.workout_zone_springboot.service.IService;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -19,7 +19,7 @@ import java.util.Scanner;
 public class WorkoutZoneSpringboot implements CommandLineRunner {
 	// Dependency Injection from 'Service' layer into 'Presentation' layer
 	@Autowired
-	private ICustomerService customerService;
+	private IService customerService;
 
 	// App Attributes
 		// Software Version

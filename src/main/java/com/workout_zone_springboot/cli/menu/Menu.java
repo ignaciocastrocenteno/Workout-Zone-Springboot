@@ -8,7 +8,7 @@ import static com.workout_zone_springboot.cli.menu.MembershipMenu.displayMembers
 import com.workout_zone_springboot.model.Customer;
 import com.workout_zone_springboot.model.MEMBERSHIP_TYPE;
 import com.workout_zone_springboot.model.TYPE_OF_CURRENCY;
-import com.workout_zone_springboot.service.ICustomerService;
+import com.workout_zone_springboot.service.IService;
 
 import java.util.List;
 import java.util.Scanner;
@@ -48,7 +48,7 @@ public abstract class Menu {
                         """);
     }
 
-    public static boolean executeOption(Scanner input, ICustomerService customerOperations) {
+    public static boolean executeOption(Scanner input, IService customerOperations) {
         boolean result = false;
         System.out.print(MENU_ENTER_AN_OPTION);
         int menuOption = Integer.parseInt(input.nextLine());
